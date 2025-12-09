@@ -15,19 +15,7 @@ Speech Recognition Assistant is a Python project that utilizes speech recognitio
 - Shutdown or restart your system with the `shutdown` and `restart` commands
 - Generate code based on a given prompt with the `generate code` command
 
-## Installation
 
-To run the Speech Recognition Assistant, follow these steps:
-
-1. Clone the repository:
-   ```shell
-   git clone(https://github.com/AbinandhMJ/Python-ALEXA-SpeechRecognition-Assistant)
-2. Navigate to the project directory:
-   `` cd Speech-Recognition-Assistant
-   ``
-3. Install the required dependencies:
-   ``pip install -r requirements.txt
-   ``
 ## Usage
 
 1. Run the script:
@@ -51,16 +39,4 @@ To run the Speech Recognition Assistant, follow these steps:
 * Generate code
 * Write different kinds of creative content
 
-```
 
-## Contributing
-
-Contributions to the Speech Recognition Assistant project are welcome. If you encounter any issues, have suggestions for improvements, or want to add new features, please feel free to submit a pull request.
-
-
-Please make sure to update tests as appropriate.
-
-## License
-This project is licensed under the
-[MIT License.](https://choosealicense.com/licenses/mit/) 
-If you have any further questions, feel free to ask!
